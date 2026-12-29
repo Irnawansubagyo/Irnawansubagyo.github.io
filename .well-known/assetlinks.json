@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.irnawansubagyo.kampungbuntel",
       "sha256_cert_fingerprints": [
-        "DC:EE:69:2F:83:90:85:89:03:B2:A4:F1:8B:4F:F9:EF:9F:1F:4B:DA:5B:17:04:4B:DA:43:B9:14:9A:83:2F:44"
+        "DC:EE:69:2F:83:90:85:89:03:B2:A4:F1:8B:4F:F9:EF:9F:1F:4B:DA:5B:17:04:4B:DA:43:B9:14:9A:83:2F:44",
+        "4A:C5:FD:F7:20:6C:17:0A:1F:A4:CD:89:71:2A:01:6B:B5:B2:E3:C4:BB:4F:78:92:C6:97:41:F0:38:50:C0:0A"
       ]
     }
   }
