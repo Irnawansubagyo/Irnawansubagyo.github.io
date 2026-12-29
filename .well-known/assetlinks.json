@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.irnawansubagyo.kampungbuntel",
+      "sha256_cert_fingerprints": [
+        "DC:EE:69:2F:83:90:85:89:03:B2:A4:F1:8B:4F:F9:EF:9F:1F:4B:DA:5B:17:04:4B:DA:43:B9:14:9A:83:2F:44"
+      ]
+    }
+  }
+]
